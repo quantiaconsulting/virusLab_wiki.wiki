@@ -18,7 +18,7 @@ we have been able to rapidly design corresponding systems for the domain of vira
 In April 2020 we proposed the [Viral Conceptual Model (VCM)](https://doi.org/10.1007/978-3-030-62522-1_29), 
 which was developed by interviewing a variety of experts of the various aspects of virus research (including clinicians,  
 epidemiological experts, drug and vaccine developers). 
-In August 2020 we produced the corresponding integrated and curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://geco.deib.polimi.it/virusurf/](http://geco.deib.polimi.it/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC and has a special endpoint for data deposited into GISAID [http://geco.deib.polimi.it/virusurf_gisaid/](http://geco.deib.polimi.it/virusurf_gisaid/).
+In August 2020 we produced the corresponding integrated and curated database [ViruSurf](https://doi.org/10.1093/nar/gkaa846) [http://gmql.eu/virusurf/](http://gmql.eu/virusurf/), which integrates viral sequences from NCBI GenBank, RefSeq, COG-UK, NMDC.
 At the end of this year, we are now proposing VirusLab [http://genomic.deib.polimi.it/viruslab/](http://genomic.deib.polimi.it/viruslab/), 
 an instrument to analyze, visualize and inspect viral variants over populations and sub-populations of interest.
  
@@ -39,13 +39,11 @@ possibly merging the populations of different sessions into a single one.
 The main inputs of VirusLab are:
 - user-input raw sequence files (in FASTQ), plus corresponding metadata in CSV format, for SARS-CoV-2
 - user-input FASTA files (plus corresponding metadata in CSV format) for a variety of different viruses (SARS-CoV-2, SARS-CoV, MERS-CoV, Dengue and Ebola are currently supported);
-- a repository of pre-loaded JSON files that are provided to the user (representing interesting populations from NCBI/COG-UK/GISAID data)
+- a repository of pre-loaded JSON files that are provided to the user (representing interesting populations from NCBI/COG-UK)
 - any application that can produce a _JSON-session_ correctly formatted file (we provide documentation on how the JSON-session is formed in [Upload JSON](Upload-JSON) page)
 
 VirusLab can also be used as an interface to other systems of the same suite, 
-all of which can build the appropriate JSON-session needed from VirusLab:
-- Ready to use: [ViruSurf](http://geco.deib.polimi.it/virusurf/);
-- Ready to use: [ViruSurf_GISAID](http://geco.deib.polimi.it/virusurf_gisaid/)
+all of which can build the appropriate JSON-session needed from VirusLab. We now provide [ViruSurf](http://gmql.eu/virusurf/).
 
 As an additional point, for SARS-CoV-2 virus we can highlight interesting mutations 
 as collected into a [Knowledge Base](Knowledge-Base) that matches amino acid mutations 
